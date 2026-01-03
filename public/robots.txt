@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /register/
+Disallow: /dashboard/
+Disallow: /private/
+
+Allow: /
+
+# Sitemap utama
+Sitemap: https://tka.sdntomang03.sch.id/sitemap.xml
